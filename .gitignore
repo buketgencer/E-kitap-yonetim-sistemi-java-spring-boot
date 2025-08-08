@@ -1,13 +1,25 @@
-# Maven target klasörü
+# Build çıktıları
 target/
 
 # IntelliJ IDEA ayarları
 .idea/
 *.iml
 
+# Eclipse ayar dosyaları
+.classpath
+.project
+.settings/
+
+# VS Code ayarları
+.vscode/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+
 # Log dosyaları
 *.log
 
-# OS tarafından oluşturulan dosyalar
-.DS_Store
-Thumbs.db
+# Geçici dosyalar
+*.tmp
+*.bak
