@@ -1,0 +1,13 @@
+# Maven target klasörü
+target/
+
+# IntelliJ IDEA ayarları
+.idea/
+*.iml
+
+# Log dosyaları
+*.log
+
+# OS tarafından oluşturulan dosyalar
+.DS_Store
+Thumbs.db
